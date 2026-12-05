@@ -1,0 +1,4 @@
+xposedmodule=true
+xposeddescription=Nexora: Advanced RedMagic & Nubia System Tuner (VoWiFi, Volume, Bluetooth Receiver & ADB)
+xposedminversion=82
+xposedscopes=com.android.settings,com.android.systemui,com.android.bluetooth,system
