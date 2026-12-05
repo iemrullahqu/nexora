@@ -11,8 +11,8 @@ android {
         applicationId = "dev.nexora.tuner"
         minSdk = 26
         targetSdk = 34
-        versionCode = 1
-        versionName = "1.0.0"
+        versionCode = 2
+        versionName = "0.1-alpha"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {
@@ -60,6 +60,6 @@ dependencies {
     implementation("androidx.compose.ui:ui-tooling")
     implementation("androidx.compose.material3:material3")
     
-    // Xposed API (compileOnly)
-    compileOnly("de.robv.android.xposed:api:82")
+    // Xposed API (compileOnly) - LSPosed entegrasyonu için cihazdaki LSPosed framework sağlar
+    // compileOnly("de.robv.android.xposed:api:82")
 }
